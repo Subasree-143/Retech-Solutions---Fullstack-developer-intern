@@ -1,0 +1,12 @@
+data-pipeline/
+│── main.py
+│── config.py
+│── ingestion.py
+│── processing.py
+│── storage.py
+│── logger.py
+│── utils.py
+│── requirements.txt
+│── raw_data.csv
+│── processed_data.csv
+│── README.md

@@ -1,0 +1,13 @@
+automated-reporting-system/
+│── main.py
+│── config.py
+│── database.py
+│── report_service.py
+│── scheduler.py
+│── exporter.py
+│── requirements.txt
+│── sample_data.csv
+│── reports/
+│   ├── report.csv
+│   ├── report.txt
+│── README.md

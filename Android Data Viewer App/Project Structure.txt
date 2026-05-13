@@ -1,0 +1,16 @@
+android-data-viewer/
+│── app/
+│   ├── java/com/example/dataviewer/
+│   │   ├── MainActivity.java
+│   │   ├── DatabaseHelper.java
+│   │   ├── DataModel.java
+│   │   ├── DataAdapter.java
+│   │
+│   ├── res/layout/
+│   │   ├── activity_main.xml
+│   │   ├── item_row.xml
+│   │
+│   ├── AndroidManifest.xml
+│
+│── build.gradle
+│── README.md

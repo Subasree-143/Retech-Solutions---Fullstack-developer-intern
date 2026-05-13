@@ -1,0 +1,5 @@
+RAW_DATA_FILE = "raw_data.csv"
+PROCESSED_DATA_FILE = "processed_data.csv"
+DATABASE_NAME = "pipeline.db"
+TABLE_NAME = "processed_records"
+LOG_FILE = "pipeline.log"

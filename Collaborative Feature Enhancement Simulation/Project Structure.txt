@@ -1,0 +1,17 @@
+collaborative-workflow/
+│── README.md
+│── CONTRIBUTING.md
+│── CHANGELOG.md
+│── issues/
+│   ├── issue_1_data_validation.md
+│   ├── issue_2_dashboard_feature.md
+│   ├── issue_3_pipeline_bug.md
+│
+│── pull_requests/
+│   ├── pr_1_validation_fix.md
+│   ├── pr_2_dashboard_ui.md
+│   ├── pr_3_pipeline_optimization.md
+│
+│── docs/
+│   ├── architecture.md
+│   ├── workflow.md

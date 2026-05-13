@@ -1,0 +1,4 @@
+total_records: 5
+average_salary: 59000
+max_salary: 70000
+min_salary: 48000
